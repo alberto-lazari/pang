@@ -1,5 +1,7 @@
 # Pang Clone
 
+https://github.com/user-attachments/assets/617b4a80-bf7b-4054-b5e9-87267683fd03
+
 **Try it on [itch.io](https://alberto-lazari.itch.io/pang) from your browser!**
 
 A clone of a simple 2D arcade shooter, made in Unity.
